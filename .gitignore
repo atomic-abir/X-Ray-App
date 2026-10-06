@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.zip
+.streamlit/secrets.toml
+
+# Patient X-rays must never be committed; keep only the placeholder note.
+samples/*
+!samples/README.txt

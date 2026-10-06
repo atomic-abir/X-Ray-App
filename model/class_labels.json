@@ -1,0 +1,18 @@
+{
+  "model": "MobileNetV2",
+  "version": "fine-tuned",
+  "classes": [
+    "Chest",
+    "Hand",
+    "Head",
+    "Leg",
+    "Neck",
+    "Pelvis",
+    "Teeth"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "preprocess": "tensorflow.keras.applications.mobilenet_v2.preprocess_input"
+}
