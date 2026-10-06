@@ -3,6 +3,17 @@
 Fine-tuned MobileNetV2 that classifies an X-ray into Chest, Hand, Head, Leg, Neck, Pelvis or Teeth,
 with a Grad-CAM heatmap. Runs locally on CPU.
 
+## Live demo
+
+<!-- Paste the Streamlit Community Cloud URL here after deploying. -->
+**Not deployed yet.** The app will be available at:
+
+<https://REPLACE-ME.streamlit.app>
+
+Deployed from `main` via [share.streamlit.io](https://share.streamlit.io) with `app.py` as the
+entry point. Set **Python 3.12** under *Advanced settings*: `tensorflow==2.20.0` has no wheel
+for Python 3.13 or newer.
+
 ## Folder
 
 ```
